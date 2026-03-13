@@ -1,0 +1,133 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 127
+    values:
+      - Echopark.hdr
+      - Extras
+      - Extras/Attack_UI_Img.jpg
+      - GI480_Archer
+      - GI480_Archer/Archer_Attack.fbx/Animations
+      - GI480_Archer/Archer_Attack.fbx/Animations/Layer0
+      - GI480_Archer/Archer_Attack.fbx/Archer_Attack
+      - GI480_Archer/Archer_Idle.fbx
+      - GI480_Archer/Archer_Idle.fbx/Animations
+      - GI480_Archer/Archer_Idle.fbx/Animations/Layer0
+      - GI480_Archer/Archer_Idle.fbx/Archer_Idle
+      - GI480_Archer/Archer_MAIN.fbx
+      - GI480_Archer/Archer_MAIN.fbx/.hidden
+      - GI480_Archer/Archer_MAIN.fbx/.hidden/Akai_MAT1
+      - GI480_Archer/Archer_MAIN.fbx/.hidden/white
+      - GI480_Archer/Archer_MAIN.fbx/Animations
+      - GI480_Archer/Archer_MAIN.fbx/Animations/Take 001
+      - GI480_Archer/Archer_MAIN.fbx/Animations/mixamo.com
+      - GI480_Archer/Archer_MAIN.fbx/Archer_MAIN
+      - GI480_Archer/Archer_MAIN.fbx/Materials
+      - GI480_Archer/Archer_MAIN.fbx/Materials/Akai_MAT1
+      - GI480_Archer/Archer_MAIN.fbx/Materials/Arrow_MAT
+      - GI480_Archer/Archer_MAIN.fbx/Materials/Body_MAT1
+      - GI480_Archer/Archer_MAIN.fbx/Materials/Bow_MAT
+      - GI480_Archer/Archer_MAIN.fbx/Materials/EyeSpec_MAT1
+      - GI480_Archer/Archer_MAIN.fbx/Materials/phong1
+      - GI480_Archer/Archer_MAIN.fbx/Meshes
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Arrow_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Body_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Bow_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Clothes_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Eyelashes_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Meshes/Erika_Archer_Eyes_Mesh
+      - GI480_Archer/Archer_MAIN.fbx/Textures
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Arrow_DIFF
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Arrow_NM
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Bow_DIFF
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Bow_NM
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Erika_Archer_Clothes_diffuse
+      - GI480_Archer/Archer_MAIN.fbx/Textures/Erika_Archer_Clothes_normal
+      - GI480_Archer/Archer_MAIN.fbx/Textures/FemaleFitA_Body_diffuse
+      - GI480_Archer/Archer_MAIN.fbx/Textures/FemaleFitA_StdNM
+      - GI480_Archer/Archer_MAIN.fbx/Textures/FemaleFitA_eyelash_diffuse
+      - GI480_Archer/Archer_UI_Img.jpg
+      - GI480_Paladin
+      - GI480_Paladin/Paladin_Attack.fbx/Animations
+      - GI480_Paladin/Paladin_Attack.fbx/Animations/Layer0
+      - GI480_Paladin/Paladin_Attack.fbx/Paladin_Attack
+      - GI480_Paladin/Paladin_Idle.fbx
+      - GI480_Paladin/Paladin_Idle.fbx/Animations
+      - GI480_Paladin/Paladin_Idle.fbx/Animations/Layer0
+      - GI480_Paladin/Paladin_Idle.fbx/Paladin_Idle
+      - GI480_Paladin/Paladin_MAIN.fbx
+      - GI480_Paladin/Paladin_MAIN.fbx/.hidden
+      - GI480_Paladin/Paladin_MAIN.fbx/.hidden/Paladin_MAT
+      - GI480_Paladin/Paladin_MAIN.fbx/.hidden/white
+      - GI480_Paladin/Paladin_MAIN.fbx/Animations
+      - GI480_Paladin/Paladin_MAIN.fbx/Animations/Layer0
+      - GI480_Paladin/Paladin_MAIN.fbx/Materials
+      - GI480_Paladin/Paladin_MAIN.fbx/Materials/Paladin_MAT
+      - GI480_Paladin/Paladin_MAIN.fbx/Meshes
+      - GI480_Paladin/Paladin_MAIN.fbx/Meshes/Paladin_J_Nordstrom
+      - GI480_Paladin/Paladin_MAIN.fbx/Meshes/Paladin_J_Nordstrom_Helmet
+      - GI480_Paladin/Paladin_MAIN.fbx/Meshes/Paladin_J_Nordstrom_Shield
+      - GI480_Paladin/Paladin_MAIN.fbx/Meshes/Paladin_J_Nordstrom_Sword
+      - GI480_Paladin/Paladin_MAIN.fbx/Paladin_MAIN
+      - GI480_Paladin/Paladin_MAIN.fbx/Textures
+      - GI480_Paladin/Paladin_MAIN.fbx/Textures/Paladin_diffuse
+      - GI480_Paladin/Paladin_MAIN.fbx/Textures/Paladin_normal
+      - GI480_Paladin/Paladin_UI_Img.jpg
+      - Image 2.mat
+      - Image 3.mat
+      - Image.mat
+      - Image.png
+      - World Object Controller 2.lspkg
+      - World Object Controller 2.lspkg/Materials
+      - World Object Controller 2.lspkg/Materials/graph_matte_shadow.mat
+      - World Object Controller 2.lspkg/Materials/ground_grid.mat
+      - World Object Controller 2.lspkg/Materials/sphere_diffuse.mat
+      - World Object Controller 2.lspkg/Materials/touch_collision.mat
+      - World Object Controller 2.lspkg/Meshes
+      - World Object Controller 2.lspkg/Meshes/Sphere.mesh
+      - World Object Controller 2.lspkg/Meshes/plane.mesh
+      - World Object Controller 2.lspkg/Meshes/touch_collision_cube.mesh
+      - World Object Controller 2.lspkg/Scripts
+      - World Object Controller 2.lspkg/Scripts/WorldObjectController.js
+      - World Object Controller 2.lspkg/Shaders
+      - World Object Controller 2.lspkg/Shaders/graph_matte_shadow.ss_graph
+      - World Object Controller 2.lspkg/Shaders/ground_grid.ss_graph
+      - World Object Controller 2.lspkg/Shaders/touch_collision.ss_graph
+      - World Object Controller 2.lspkg/Shaders/uber_diffuse.ss_graph
+      - World Object Controller 2.lspkg/Textures
+      - World Object Controller 2.lspkg/Textures/Base.png
+      - World Object Controller 2.lspkg/Textures/MaterialParams.png
+      - World Object Controller 2.lspkg/Textures/Normal.png
+      - World Object Controller 2.lspkg/Textures/ground_grid.png
+      - World Object Controller 2.lspkg/World Object Controller__ADD_TO_SCENE.prefab
+      - World Object Controller 2.lspkg/package.native
+      - World Object Controller.lspkg
+      - World Object Controller.lspkg/Materials
+      - World Object Controller.lspkg/Materials/graph_matte_shadow.mat
+      - World Object Controller.lspkg/Materials/ground_grid.mat
+      - World Object Controller.lspkg/Materials/sphere_diffuse.mat
+      - World Object Controller.lspkg/Materials/touch_collision.mat
+      - World Object Controller.lspkg/Meshes
+      - World Object Controller.lspkg/Meshes/Sphere.mesh
+      - World Object Controller.lspkg/Meshes/plane.mesh
+      - World Object Controller.lspkg/Meshes/touch_collision_cube.mesh
+      - World Object Controller.lspkg/Scripts
+      - World Object Controller.lspkg/Scripts/WorldObjectController.js
+      - World Object Controller.lspkg/Shaders
+      - World Object Controller.lspkg/Shaders/graph_matte_shadow.ss_graph
+      - World Object Controller.lspkg/Shaders/ground_grid.ss_graph
+      - World Object Controller.lspkg/Shaders/touch_collision.ss_graph
+      - World Object Controller.lspkg/Shaders/uber_diffuse.ss_graph
+      - World Object Controller.lspkg/Textures
+      - World Object Controller.lspkg/Textures/Base.png
+      - World Object Controller.lspkg/Textures/MaterialParams.png
+      - World Object Controller.lspkg/Textures/Normal.png
+      - World Object Controller.lspkg/Textures/ground_grid.png
+      - World Object Controller.lspkg/World Object Controller__ADD_TO_SCENE.prefab
+      - World Object Controller.lspkg/package.native
+      - archerAudio.mp3
+      - attackAudio.mp3
+      - flat.ss_graph
+      - paladinAudio.mp3
+      - scripts/GameManager.ts
+  options: 4

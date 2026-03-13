@@ -1,0 +1,46 @@
+- !<AssetImportMetadata/2dacab39-4016-8eaf-3bba-2076e2d80140>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 87556370-2576-4fd9-b3b6-16aa40c84418
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 87556370-2576-4fd9-b3b6-16aa40c84418
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: 4lPcF6v4TSOEsfTFywcD5R
+  AssetDataMap:
+    JavaScriptAsset: !<own> f9f68788-fdba-4421-a42d-be4f300e32ed
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/f9f68788-fdba-4421-a42d-be4f300e32ed>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: "Controls the touch, hiding, and showing functionality of the movable object"
+  VersionMajor: 1
+  VersionMinor: 2
+  VersionPatch: 0
+  ComponentUid: 2db057eb-d17e-42a2-be48-a314e6adf0e2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    groundGrid: false
+    touchCollisionMaterial: false
+    worldTrackingComponent: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - touchCollisionMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      groundGrid: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      worldTrackingComponent: !<reference.DeviceTracking> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

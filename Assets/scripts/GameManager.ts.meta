@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/1b3dea0a-00e1-4f2c-b967-b01293ea3a1c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 11b13be5-a2ac-414c-8591-a47d15cb42be
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 11b13be5-a2ac-414c-8591-a47d15cb42be
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 8fb9eb60-fdbb-4a08-9ba1-f4c7a1772dae
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/8fb9eb60-fdbb-4a08-9ba1-f4c7a1772dae>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 1bba646d-30bc-4017-82cb-69f08066a9f5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    archerAnim: false
+    archerAudio: false
+    archerButton: false
+    archerObj: false
+    attackAudio: false
+    attackButton: false
+    paladinAnim: false
+    paladinAudio: false
+    paladinButton: false
+    paladinObj: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - paladinButton: !<reference.InteractionComponent> 00000000-0000-0000-0000-000000000000
+      archerButton: !<reference.InteractionComponent> 00000000-0000-0000-0000-000000000000
+      attackButton: !<reference.InteractionComponent> 00000000-0000-0000-0000-000000000000
+      paladinObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      archerObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      paladinAnim: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      archerAnim: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      paladinAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      archerAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      attackAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.InteractionComponent paladinButton
+    - // @input Component.InteractionComponent archerButton
+    - // @input Component.InteractionComponent attackButton
+    - // @input SceneObject paladinObj
+    - // @input SceneObject archerObj
+    - // @input Component.AnimationPlayer paladinAnim
+    - // @input Component.AnimationPlayer archerAnim
+    - // @input Component.AudioComponent paladinAudio
+    - // @input Component.AudioComponent archerAudio
+    - // @input Component.AudioComponent attackAudio

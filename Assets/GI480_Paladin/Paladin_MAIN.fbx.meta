@@ -1,0 +1,1453 @@
+- !<AssetImportMetadata/ca2cc567-d386-48c9-be46-e4c3b565ac3e>
+  ImportedAssetIds:
+    .hidden/Paladin_MAT: !<reference> 7eaabb97-53e7-4416-824e-ee199aa86313
+    .hidden/white: !<reference> a2e678b5-755e-44de-be12-ce38023f74f6
+    0033d45225907b20: !<reference> 859c4600-367a-459d-a0ab-d962b775d580
+    0427664bae5dbf49: !<reference> 33c1bcce-829d-403d-bc0b-1c78b6d3f97c
+    043da1ff49f0b67b: !<reference> 710ce361-9d9f-4fd5-95e2-8893c6951ce8
+    064d088817e6b823: !<reference> 70b48ea7-3991-4c32-9a7d-c90983913388
+    06c7792679dd4114: !<reference> 6af9d860-0a53-4e5f-b5e6-79880ce67e1c
+    0b513e7b4aa8d554: !<reference> c20c5589-2893-42c6-b1f4-98e6e8252ab1
+    0d1dbf1bae153693: !<reference> f8f5630a-0d89-48c5-b48e-af369a56734f
+    0d875377206b0841: !<reference> fabd6ba5-ca89-41cf-9f9e-6bff2d3de6ee
+    0fac79b7f69b257a: !<reference> b13807b1-78b0-480b-808a-4a10fc6161a8
+    0feb722b802e6387: !<reference> 2b7b3012-07e6-42a5-be8c-b408d9399895
+    1705aea8d34f6d80: !<reference> 1eec75a1-6de7-4b95-9504-5ff67ff7e0bf
+    198e827c667906d0: !<reference> 9e0adeed-745a-4d4a-8692-002c1a1aa63f
+    249b3c6fdcff85d4: !<reference> 827a8d93-be59-4c14-a77d-a9e95b559f04
+    291c78f227308b58: !<reference> 3fa2e6be-418f-4976-aef8-884b6d419cd5
+    2e6887451bf05d71: !<reference> 4315844e-60c5-4959-b53d-b5e1aadef298
+    31b39dbb11bd0a6c: !<reference> 6a1867b2-8031-4081-89cb-4f5c659fe971
+    3e8cf93261f93c71: !<reference> b2a503c7-5e38-41e1-855a-9f5a3ed4f1bf
+    3f8e6413a88269cc: !<reference> 97a7fd96-0e54-4040-b635-b90f4f502cb1
+    42019c850879235f: !<reference> accb1121-f9fb-46b5-a2c3-f482b73c300b
+    440d9cc25b7d70e7: !<reference> db546405-5300-4daa-b9f8-d36ab358215f
+    441cf0e2454178ee: !<reference> 7c3b02c7-b3d4-4d90-8ab0-371d5bee836c
+    457b204ee5265a73: !<reference> 05f294bb-c070-4ce5-933e-f06aff5cf3c3
+    476b2b2afb7068ed: !<reference> b5ea991f-1c65-46cc-a42a-b4d8834898e7
+    4b0e689e0d82b093: !<reference> 04711cf7-9e7c-4a8e-b09e-c767b01c21f6
+    4d6fac7c8c30555a: !<reference> fffe2212-e825-4c04-ad66-52c98fbcecd6
+    4ec53cc0c6769c9c: !<reference> 58387806-4eea-4504-9e4a-fc9639b5762a
+    5aead3e65523a04b: !<reference> e6cbfd99-1463-41fb-9af6-5607f3a82340
+    5c09d064c11c7830: !<reference> 307f9513-5e9d-48bf-9175-cd6c328f391b
+    5f56d7bc309a893d: !<reference> 72daf11c-485f-4fed-a210-e6db81a731fc
+    614812136e6ad6d1: !<reference> c84cf8d7-89ac-473c-a3da-961e53085c65
+    6c9af3998a4950e1: !<reference> ba1e810c-8430-433a-ad28-f959fa2562a1
+    6d2df2f720dbb1c7: !<reference> a5b9e222-dd8e-47c8-8d71-5f412f52add4
+    755a6f902bac7b41: !<reference> cc1a6573-e99d-4fb3-8587-cb364b42b99f
+    7582ce88547ff793: !<reference> 9c2805c4-dcc5-4ba2-8011-5d07e68a7455
+    798ee2974fe854f1: !<reference> 04142833-2fcc-498b-aa9f-beb1ca2e97c8
+    7a0dd5cd69df73fa: !<reference> 157b2507-71c3-4360-ad87-7448aef6311f
+    7a3e35ca8528a39a: !<reference> fcb6cadc-8adb-4a3e-a7d1-ef52014bc3ba
+    7a579551954a2789: !<reference> 252ebda3-4f21-47b8-ac79-3a13551cbb50
+    7c341ee6a4f8ae2e: !<reference> 341e54eb-223a-4408-9dcc-72083b9a5ae6
+    8657a4e895da6aa8: !<reference> 8da38770-0d19-4042-bba0-abb4c031aad7
+    8d9d3977b3dcece1: !<reference> db0c85a0-8f1f-4739-83df-bf80e10b9fdc
+    8fb2b27b5ec8f177: !<reference> 0d0ec21b-944e-43a5-a148-ba1d509cc6c4
+    936eb29f6f151353: !<reference> fa47580a-c202-4ce8-84ac-42d34ba68007
+    9b496264f4f9e9ad: !<reference> a0f5ab6c-890f-4587-94b6-18c8fb907a9f
+    Animations/Layer0: !<reference> 8e962f73-283d-475b-a7d2-0450316848a9
+    Materials/Paladin_MAT: !<reference> 51d30db8-74e0-464f-a5b3-a112d9467217
+    Materials/Paladin_MAT|Paladin_MAT|GraphPassInfo: !<reference> 833fd72e-ff2a-42d3-b2db-470bb669d028
+    Meshes/Paladin_J_Nordstrom: !<reference> 4aa1ea11-3c35-4cd9-817b-7c0e73f5492b
+    Meshes/Paladin_J_Nordstrom_Helmet: !<reference> 5178d5f4-7e38-47bf-85b6-4e766dd63798
+    Meshes/Paladin_J_Nordstrom_Shield: !<reference> ac3ba3ca-65cb-4f49-8073-6bf326c65c73
+    Meshes/Paladin_J_Nordstrom_Sword: !<reference> fa4ffe7e-e971-4097-8ba6-d35d62d4d0c5
+    Scene: !<reference> 135b3e28-f9c4-4446-8968-98c0b5e04f8a
+    Textures/Paladin_diffuse: !<reference> cc690a5e-a164-427a-b797-745fca8f4907
+    Textures/Paladin_normal: !<reference> 9697e48d-b12f-4dc1-b6e0-955df8ce76e5
+    a1659f10b719496c: !<reference> 77f72fd2-c923-4a42-85b6-6061a7dcb71e
+    a22e373b7cc97cb4: !<reference> 1999d286-d6a0-45d8-8a9a-ad4ffc1938d2
+    a5c14c749b13d750: !<reference> 379de26a-ac9c-42e5-86cd-d63338af9868
+    a742c590865f4bb6: !<reference> c5ff2318-9aa2-42dd-9a78-fa533a48bfe8
+    a7d1cd43db1dcadd: !<reference> c7388f70-1d41-4bfd-a403-4391bb6c2a63
+    ac4a71fe744cb4e0: !<reference> ce25d403-074b-4d3a-9715-1e3cc7697225
+    b14ca26e1a651264: !<reference> 421f1d7a-5b2a-431a-871a-9d849643b002
+    b262c2991282f97a: !<reference> ac61dd0f-4591-4ae2-8261-956ebe4c6506
+    b8894c9083623827: !<reference> 6a3560df-9af4-46e3-b1d9-bf70e42e1d0b
+    be0e97c3ebd377a3: !<reference> 270762ec-47af-4e1d-b51f-724a42426556
+    be9eba610b36ff53: !<reference> 732ad34e-e0a1-414c-9397-33ef222560f7
+    bf4c373a2e3e9699: !<reference> 6dfe5abc-b1b9-498a-a93e-2ce64c6a512e
+    c06c40ad0f80f81e: !<reference> bd187ef9-2487-497b-9510-878816deffa7
+    c0e538add3990ce4: !<reference> d6042bfc-777f-497a-a9a1-50b1103c4190
+    c4dc6131c0d4ecc1: !<reference> e12c1b8b-61d2-4e8c-9dc9-d74e708a798a
+    c961c5039dd19d70: !<reference> 9ea32977-f8e2-4a93-8a4a-bb4d247d8e3e
+    cfba9c74ab50c185: !<reference> c9544892-4595-479a-97a2-1827b2ef0515
+    d38faf909d77db3f: !<reference> 419fe313-c0e4-4cb7-af97-b59f77cf7537
+    d487fb91f5c6df74: !<reference> 0978fe47-bde8-46eb-9bce-60c98ee8fe76
+    d6ace69245c23e68: !<reference> 4b3d8156-cf4d-434d-a7a6-b43db314b13c
+    d7b80b1d371ac325: !<reference> e8a81912-8616-4160-afbd-53c132ef529f
+    da4566171e406a2e: !<reference> cb444dfb-2bd9-441d-9a96-26097f0fff49
+    dad68e12295c51c2: !<reference> c7ace350-a9b2-4684-abf2-b2ae4cc046c7
+    e0e7cd3d7655bc0b: !<reference> 29576d2c-cf18-4041-bf0f-208493ad7c50
+    e1b3301f0030a4a6: !<reference> 2be6ea7d-5e63-4cd8-9a48-29c2da8c79d9
+    e1ddde9b3070fbc6: !<reference> ac58e010-fab2-4fcd-be53-ccccb2e2d78f
+    e36e5aa8103f29b3: !<reference> df474689-cb9b-4fca-abe8-e16b9bda2abf
+    e705d784ae2d76e4: !<reference> 1cb41b12-9731-4826-9b63-182b0fda5857
+    e8ab89ecb0315043: !<reference> d4897b54-8fdc-4406-92e4-bbe2779e525c
+    f48916a4c0fe834f: !<reference> e3fe2600-65d9-4624-aa7e-bc1b5d374baa
+    f4c9229538fa8d6c: !<reference> 013240f9-e3e3-464c-92f0-0e22a45fb0e5
+    f6737bda526a681e: !<reference> b4e239e5-78e1-4bdb-b7cb-be070fd4361f
+    f8dfcba3a07f8afe: !<reference> f1847a28-f035-4caf-b9ac-2eb019c89f24
+    fb755367f80cce3c: !<reference> f7a0350d-ed7e-4757-968a-a295fa4a2bea
+    fc8d59d09f4a0726: !<reference> 1a5ec540-6c3c-4654-a49c-36e8727f3aca
+    fd511fe5ff3ef288: !<reference> 1e3e7891-14ee-4c9b-9911-01e85dfd4764
+  ImporterName: FbxImporter
+  PrimaryAsset: !<reference> 135b3e28-f9c4-4446-8968-98c0b5e04f8a
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> dd7e3191-b83e-4375-8564-561d096de8f0
+  DependentFiles:
+    []
+  ImporterSettings: !<FbxImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangentsAndBinormals: true
+    RegenerateTangentsAndBinormals: false
+    RegenerateNormalsForSkinnedMeshes: true
+    ImportBlendShapeAnimation: true
+    ImportVertexAnimation: true
+    GeneratePivots: true
+    TriangulateNURBS: true
+    UseLegacyFbxLoader: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionMipmapSettings>
+          Level: Medium
+          Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/013240f9-e3e3-464c-6d0f-f1dd5ba04f1a>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftToe_End"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.120000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/04142833-2fcc-498b-5560-414e35d16837>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandPinky1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -4.712751, y: 8.985332, z: -0.221656}
+    Rotation: {x: 0.000000, y: -0.000010, z: -0.000031}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3fa2e6be-418f-4976-5107-77b492be632a
+  Components:
+    []
+- !<SceneObject/04711cf7-9e7c-4a8e-4f61-38984fe3de09>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftLeg"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 41.702000, z: 0.000000}
+    Rotation: {x: -5.646894, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9c2805c4-dcc5-4ba2-7fee-a2f819758baa
+  Components:
+    []
+- !<SceneObject/05f294bb-c070-4ce5-6cc1-0f9500a30c3c>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandRing2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 4.019398, z: -0.000000}
+    Rotation: {x: -0.000030, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 732ad34e-e0a1-414c-6c68-cc10ddda9f08
+  Components:
+    []
+- !<SceneObject/0978fe47-bde8-46eb-6431-9f3671170189>
+  PrefabRemaps:
+    []
+  Name: Paladin_J_Nordstrom_Shield
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bd187ef9-2487-497b-6aef-7877e9210058
+- !<SceneObject/0d0ec21b-944e-43a5-5eb7-45e2af63393b>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightEye"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.377507, y: 7.935719, z: 7.063704}
+    Rotation: {x: 90.000000, y: -90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/157b2507-71c3-4360-5278-8bb75109cee0>
+  PrefabRemaps:
+    []
+  Name: Paladin_MAIN
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> db546405-5300-4daa-4607-2c954ca7dea0
+    - !<own> 0978fe47-bde8-46eb-6431-9f3671170189
+    - !<own> fa47580a-c202-4ce8-7b53-bd2cb4597ff8
+    - !<own> 827a8d93-be59-4c14-5882-5616a4aa60fb
+    - !<own> 6dfe5abc-b1b9-498a-56c1-d319b395aed1
+  Components:
+    - !<own> e12c1b8b-61d2-4e8c-6236-28b18f758675
+    - !<own> ac58e010-fab2-4fcd-41ac-33334d1d2870
+- !<RenderMeshVisual/1999d286-d6a0-45d8-7565-52b003e6c72d>
+  PrefabRemaps:
+    []
+  Name: component_4
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 51d30db8-74e0-464f-a5b3-a112d9467217
+  Mesh: !<reference> 5178d5f4-7e38-47bf-85b6-4e766dd63798
+  Skin: !<reference> e12c1b8b-61d2-4e8c-6236-28b18f758675
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1a5ec540-6c3c-4654-5b63-c9178d80c535>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandRing2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 4.019396, z: 0.000000}
+    Rotation: {x: 0.000032, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6a1867b2-8031-4081-7634-b0a39a60168e
+  Components:
+    []
+- !<SceneObject/1cb41b12-9731-4826-649c-e7d4f025a7a8>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandMiddle4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.824987, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1e3e7891-14ee-4c9b-66ee-fe17a202b89b>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandIndex3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.543035, z: -0.000000}
+    Rotation: {x: -0.000039, y: 0.000000, z: -0.000035}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 379de26a-ac9c-42e5-7932-29ccc7506797
+  Components:
+    []
+- !<SceneObject/1eec75a1-6de7-4b95-6afb-a00980081f40>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Spine"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.017331, y: 10.574832, z: -1.117231}
+    Rotation: {x: -6.030870, y: -0.011227, z: -0.087173}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 421f1d7a-5b2a-431a-78e5-627b69bc4ffd
+  Components:
+    []
+- !<SceneObject/252ebda3-4f21-47b8-5386-c5ecaae344af>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:HeadTop_End"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 18.311884, z: 3.086911}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/270762ec-47af-4e1d-4ae0-8db5bdbd9aa9>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 51d30db8-74e0-464f-a5b3-a112d9467217
+  Mesh: !<reference> fa4ffe7e-e971-4097-8ba6-d35d62d4d0c5
+  Skin: !<reference> e12c1b8b-61d2-4e8c-6236-28b18f758675
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/29576d2c-cf18-4041-40f0-df7b6c5283af>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftShoulder"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 5.934977, y: 13.670222, z: -1.662610}
+    Rotation: {x: 97.516182, y: 89.878052, z: -0.002417}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b13807b1-78b0-480b-7f75-b5ef039e9e57
+  Components:
+    []
+- !<SceneObject/2b7b3012-07e6-42a5-4173-4bf726c6676a>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandRing1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.241705, y: 9.308411, z: -0.143550}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000039}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 05f294bb-c070-4ce5-6cc1-0f9500a30c3c
+  Components:
+    []
+- !<SceneObject/2be6ea7d-5e63-4cd8-65b7-d63d25738626>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHand"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 21.603510, z: 0.000000}
+    Rotation: {x: -0.000010, y: -0.014745, z: -0.000010}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 419fe313-c0e4-4cb7-5068-4a6088308ac8
+    - !<own> a0f5ab6c-890f-4587-6b49-e737046f8560
+    - !<own> 7c3b02c7-b3d4-4d90-754f-c8e2a4117c93
+    - !<own> 77f72fd2-c923-4a42-7a49-9f9e582348e1
+    - !<own> 04142833-2fcc-498b-5560-414e35d16837
+    - !<own> d6042bfc-777f-497a-565e-af4eefc3be6f
+  Components:
+    []
+- !<SceneObject/307f9513-5e9d-48bf-6e8a-3293cd70c6e4>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftUpLeg"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 9.789107, y: -5.875878, z: -0.583682}
+    Rotation: {x: 0.848083, y: 0.000000, z: 179.999924}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 04711cf7-9e7c-4a8e-4f61-38984fe3de09
+  Components:
+    []
+- !<SceneObject/33c1bcce-829d-403d-43f4-e387492c0683>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandMiddle2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 4.014636, z: 0.000000}
+    Rotation: {x: -0.000000, y: -0.000000, z: -0.000034}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cb444dfb-2bd9-441d-6569-d9f680f000b6
+  Components:
+    []
+- !<SceneObject/341e54eb-223a-4408-6233-8df7c465a519>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandMiddle2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 4.014638, z: -0.000000}
+    Rotation: {x: -0.000012, y: 0.000000, z: -0.000018}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 97a7fd96-0e54-4040-49ca-46f0b0afd34e
+  Components:
+    []
+- !<SceneObject/379de26a-ac9c-42e5-7932-29ccc7506797>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandIndex4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.529051, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/3fa2e6be-418f-4976-5107-77b492be632a>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandPinky2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.562538, z: 0.000000}
+    Rotation: {x: 0.000050, y: -0.000000, z: 0.000029}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4315844e-60c5-4959-4ac2-4a1e55210d67
+  Components:
+    []
+- !<SceneObject/419fe313-c0e4-4cb7-5068-4a6088308ac8>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandThumb1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.370366, y: 3.545460, z: 1.908147}
+    Rotation: {x: 26.562319, y: -1.021719, z: -30.517139}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b4e239e5-78e1-4bdb-4834-41f8f02bc9e0
+  Components:
+    []
+- !<SceneObject/421f1d7a-5b2a-431a-78e5-627b69bc4ffd>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Spine1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 12.405981, z: 0.000000}
+    Rotation: {x: -0.000052, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9e0adeed-745a-4d4a-796d-ffd3e5e559c0
+  Components:
+    []
+- !<SceneObject/4315844e-60c5-4959-4ac2-4a1e55210d67>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandPinky3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.335162, z: 0.000000}
+    Rotation: {x: -0.000040, y: 0.000010, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b5ea991f-1c65-46cc-5bd5-4b277cb76718
+  Components:
+    []
+- !<SceneObject/4b3d8156-cf4d-434d-5859-4bc24ceb4ec3>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandRing4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.540724, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/58387806-4eea-4504-61b5-0369c64a89d5>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandPinky1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 4.712735, y: 8.985473, z: -0.221630}
+    Rotation: {x: 0.000030, y: 0.000010, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c7388f70-1d41-4bfd-5bfc-bc6e4493d59c
+  Components:
+    []
+- !<SceneObject/6a1867b2-8031-4081-7634-b0a39a60168e>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandRing3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.790830, z: 0.000000}
+    Rotation: {x: 0.000000, y: -0.000000, z: -0.000012}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4b3d8156-cf4d-434d-5859-4bc24ceb4ec3
+  Components:
+    []
+- !<SceneObject/6a3560df-9af4-46e3-4e26-408f1bd1e2f4>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftEye"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.284447, y: 7.935719, z: 7.063704}
+    Rotation: {x: 90.000000, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/6af9d860-0a53-4e5f-4a19-8677f31981e3>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightShoulder"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -5.979154, y: 13.670222, z: -1.662610}
+    Rotation: {x: 97.515045, y: -89.881310, z: -0.000806}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e3fe2600-65d9-4624-5581-43e4a2c8b455
+  Components:
+    []
+- !<SceneObject/6dfe5abc-b1b9-498a-56c1-d319b395aed1>
+  PrefabRemaps:
+    []
+  Name: Paladin_J_Nordstrom
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b2a503c7-5e38-41e1-7aa5-60a5c12b0e40
+- !<SceneObject/70b48ea7-3991-4c32-6582-36f67c6ecc77>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightLeg"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 41.702000, z: -0.000000}
+    Rotation: {x: -5.647492, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c20c5589-2893-42c6-4e0b-671917dad54e
+  Components:
+    []
+- !<SceneObject/710ce361-9d9f-4fd5-6a1d-776c396ae317>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandIndex2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 3.776742, z: -0.000000}
+    Rotation: {x: -0.000055, y: -0.000014, z: -0.000042}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1e3e7891-14ee-4c9b-66ee-fe17a202b89b
+  Components:
+    []
+- !<SceneObject/72daf11c-485f-4fed-5def-19247e58ce03>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightForeArm"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 25.574347, z: 0.000000}
+    Rotation: {x: 0.000031, y: 0.000000, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2be6ea7d-5e63-4cd8-65b7-d63d25738626
+  Components:
+    []
+- !<SceneObject/732ad34e-e0a1-414c-6c68-cc10ddda9f08>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandRing3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.790831, z: -0.000000}
+    Rotation: {x: -0.000031, y: 0.000012, z: -0.000026}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> accb1121-f9fb-46b5-5d3c-0b7d48c3cff4
+  Components:
+    []
+- !<SceneObject/77f72fd2-c923-4a42-7a49-9f9e582348e1>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandRing1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.241723, y: 9.308273, z: -0.143570}
+    Rotation: {x: 0.000015, y: 0.000000, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1a5ec540-6c3c-4654-5b63-c9178d80c535
+  Components:
+    []
+- !<SceneObject/7c3b02c7-b3d4-4d90-754f-c8e2a4117c93>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandMiddle1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000043, y: 9.700624, z: -0.000002}
+    Rotation: {x: -0.000028, y: 0.000000, z: -0.000023}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 33c1bcce-829d-403d-43f4-e387492c0683
+  Components:
+    []
+- !<SceneObject/827a8d93-be59-4c14-5882-5616a4aa60fb>
+  PrefabRemaps:
+    []
+  Name: Paladin_J_Nordstrom_Helmet
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1999d286-d6a0-45d8-7565-52b003e6c72d
+- !<SceneObject/859c4600-367a-459d-5f54-269d488a2a7f>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandThumb3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.378955, z: 0.000000}
+    Rotation: {x: -0.000031, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cc1a6573-e99d-4fb3-7a78-34c9b4bd4660
+  Components:
+    []
+- !<SceneObject/8da38770-0d19-4042-445f-544b3fce5528>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandIndex2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.776740, z: 0.000000}
+    Rotation: {x: -0.000058, y: 0.000000, z: 0.000013}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fcb6cadc-8adb-4a3e-582e-10adfeb43c45
+  Components:
+    []
+- !<SceneObject/97a7fd96-0e54-4040-49ca-46f0b0afd34e>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandMiddle3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.996717, z: -0.000000}
+    Rotation: {x: 0.000019, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1cb41b12-9731-4826-649c-e7d4f025a7a8
+  Components:
+    []
+- !<SceneObject/9c2805c4-dcc5-4ba2-7fee-a2f819758baa>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftFoot"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 36.980999, z: 0.000000}
+    Rotation: {x: 52.821438, y: 3.669467, z: -1.729376}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c7ace350-a9b2-4684-540d-4d51b33fb938
+  Components:
+    []
+- !<SceneObject/9e0adeed-745a-4d4a-796d-ffd3e5e559c0>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Spine2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 14.178272, z: 0.000000}
+    Rotation: {x: 6.030933, y: 0.002021, z: 0.087795}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f7a0350d-ed7e-4757-6975-5d6a05b5d415
+    - !<own> 29576d2c-cf18-4041-40f0-df7b6c5283af
+    - !<own> 6af9d860-0a53-4e5f-4a19-8677f31981e3
+  Components:
+    []
+- !<SceneObject/9ea32977-f8e2-4a93-75b5-44b2db8271c1>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Shield_joint"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.398179, y: 14.663428, z: -5.648621}
+    Rotation: {x: -90.000000, y: 0.000000, z: 89.999969}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a0f5ab6c-890f-4587-6b49-e737046f8560>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandIndex1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.341877, y: 9.909615, z: -0.291375}
+    Rotation: {x: -0.000000, y: -0.000000, z: -0.000021}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8da38770-0d19-4042-445f-544b3fce5528
+  Components:
+    []
+- !<SceneObject/a5b9e222-dd8e-47c8-728e-a0bed0ad522b>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightUpLeg"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -9.857689, y: -5.875854, z: -0.583679}
+    Rotation: {x: 0.848303, y: 0.000000, z: 179.999924}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 70b48ea7-3991-4c32-6582-36f67c6ecc77
+  Components:
+    []
+- !<AnimationPlayer/ac58e010-fab2-4fcd-41ac-33334d1d2870>
+  PrefabRemaps:
+    []
+  Name: component_9
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 8e962f73-283d-475b-a7d2-0450316848a9
+      Name: Layer0
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 0.000000
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/ac61dd0f-4591-4ae2-7d9e-6a9141b39af9>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftForeArm"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 25.574327, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d4897b54-8fdc-4406-6d1b-441d8861ada3
+    - !<own> 9ea32977-f8e2-4a93-75b5-44b2db8271c1
+  Components:
+    []
+- !<SceneObject/accb1121-f9fb-46b5-5d3c-0b7d48c3cff4>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandRing4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.540722, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/b13807b1-78b0-480b-7f75-b5ef039e9e57>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftArm"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 12.607881, z: -0.000000}
+    Rotation: {x: -7.519204, y: -0.015878, z: -0.120311}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ac61dd0f-4591-4ae2-7d9e-6a9141b39af9
+  Components:
+    []
+- !<RenderMeshVisual/b2a503c7-5e38-41e1-7aa5-60a5c12b0e40>
+  PrefabRemaps:
+    []
+  Name: component_6
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 51d30db8-74e0-464f-a5b3-a112d9467217
+  Mesh: !<reference> 4aa1ea11-3c35-4cd9-817b-7c0e73f5492b
+  Skin: !<reference> e12c1b8b-61d2-4e8c-6236-28b18f758675
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b4e239e5-78e1-4bdb-4834-41f8f02bc9e0>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandThumb2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.808396, z: 0.000000}
+    Rotation: {x: -0.000028, y: -0.000000, z: -0.000018}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 859c4600-367a-459d-5f54-269d488a2a7f
+  Components:
+    []
+- !<SceneObject/b5ea991f-1c65-46cc-5bd5-4b277cb76718>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandPinky4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.037308, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ba1e810c-8430-433a-52d7-06a605da9d5e>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandIndex4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.529050, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/bd187ef9-2487-497b-6aef-7877e9210058>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 51d30db8-74e0-464f-a5b3-a112d9467217
+  Mesh: !<reference> ac3ba3ca-65cb-4f49-8073-6bf326c65c73
+  Skin: !<reference> e12c1b8b-61d2-4e8c-6236-28b18f758675
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c20c5589-2893-42c6-4e0b-671917dad54e>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightFoot"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 36.980968, z: -0.000000}
+    Rotation: {x: 52.821705, y: -3.669415, z: 1.729501}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f1847a28-f035-4caf-4653-d14fe63760db
+  Components:
+    []
+- !<SceneObject/c5ff2318-9aa2-42dd-6587-05acc5b74017>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandThumb3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.378955, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fabd6ba5-ca89-41cf-6061-9400d2c21911
+  Components:
+    []
+- !<SceneObject/c7388f70-1d41-4bfd-5bfc-bc6e4493d59c>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandPinky2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 3.562541, z: -0.000000}
+    Rotation: {x: -0.000013, y: -0.000000, z: 0.000062}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> df474689-cb9b-4fca-5417-1e946425d540
+  Components:
+    []
+- !<SceneObject/c7ace350-a9b2-4684-540d-4d51b33fb938>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftToeBase"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 16.700001, z: -0.000000}
+    Rotation: {x: 41.739628, y: 1.586110, z: 1.267174}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 013240f9-e3e3-464c-6d0f-f1dd5ba04f1a
+  Components:
+    []
+- !<SceneObject/c84cf8d7-89ac-473c-5c25-69e1acf7a39a>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Head"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 5.564036, z: 0.988086}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 252ebda3-4f21-47b8-5386-c5ecaae344af
+    - !<own> 6a3560df-9af4-46e3-4e26-408f1bd1e2f4
+    - !<own> 0d0ec21b-944e-43a5-5eb7-45e2af63393b
+  Components:
+    []
+- !<SceneObject/c9544892-4595-479a-685d-e7d84d10faea>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandIndex1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.341897, y: 9.909743, z: -0.291365}
+    Rotation: {x: 0.000040, y: 0.000012, z: -0.000047}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 710ce361-9d9f-4fd5-6a1d-776c396ae317
+  Components:
+    []
+- !<SceneObject/cb444dfb-2bd9-441d-6569-d9f680f000b6>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandMiddle3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.996716, z: 0.000000}
+    Rotation: {x: 0.000033, y: -0.000000, z: 0.000035}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e8a81912-8616-4160-5042-ac3ecd10ad60
+  Components:
+    []
+- !<SceneObject/cc1a6573-e99d-4fb3-7a78-34c9b4bd4660>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandThumb4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.444959, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ce25d403-074b-4d3a-68ea-e1c338968dda>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandPinky4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.037308, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d4897b54-8fdc-4406-6d1b-441d8861ada3>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHand"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000007, y: 21.603367, z: 0.000040}
+    Rotation: {x: -0.000000, y: 0.015756, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fffe2212-e825-4c04-5299-ad3670431329
+    - !<own> c9544892-4595-479a-685d-e7d84d10faea
+    - !<own> f8f5630a-0d89-48c5-4b71-50c965a98cb0
+    - !<own> 2b7b3012-07e6-42a5-4173-4bf726c6676a
+    - !<own> 58387806-4eea-4504-61b5-0369c64a89d5
+  Components:
+    []
+- !<SceneObject/d6042bfc-777f-497a-565e-af4eefc3be6f>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Sword_joint"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.770240, y: 7.959965, z: 2.820829}
+    Rotation: {x: -90.000000, y: 0.000044, z: -89.999977}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/db0c85a0-8f1f-4739-7c20-407f1ef46023>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightToe_End"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 7.120000, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/db546405-5300-4daa-4607-2c954ca7dea0>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Hips"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.034291, y: 95.578789, z: 0.500365}
+    Rotation: {x: -0.000000, y: 0.000000, z: 0.000082}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1eec75a1-6de7-4b95-6afb-a00980081f40
+    - !<own> 307f9513-5e9d-48bf-6e8a-3293cd70c6e4
+    - !<own> a5b9e222-dd8e-47c8-728e-a0bed0ad522b
+  Components:
+    []
+- !<ObjectPrefabAssetData/dd7e3191-b83e-4375-8564-561d096de8f0>
+  Prototype: !<ObjectOwner/6f63dcc5-014d-4558-a0c3-8ffd5180c764>
+    PackagePath: ""
+    objects:
+      - !<own> 157b2507-71c3-4360-5278-8bb75109cee0
+- !<SceneObject/df474689-cb9b-4fca-5417-1e946425d540>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandPinky3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.335161, z: -0.000000}
+    Rotation: {x: -0.000000, y: 0.000000, z: 0.000032}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ce25d403-074b-4d3a-68ea-e1c338968dda
+  Components:
+    []
+- !<Skin/e12c1b8b-61d2-4e8c-6236-28b18f758675>
+  PrefabRemaps:
+    []
+  Name: component_8
+  Enabled: true
+  skinBones:
+    Paladin_J_Nordstrom: !<reference> 6dfe5abc-b1b9-498a-56c1-d319b395aed1
+    Paladin_J_Nordstrom_Helmet: !<reference> 827a8d93-be59-4c14-5882-5616a4aa60fb
+    Paladin_J_Nordstrom_Shield: !<reference> 0978fe47-bde8-46eb-6431-9f3671170189
+    Paladin_J_Nordstrom_Sword: !<reference> fa47580a-c202-4ce8-7b53-bd2cb4597ff8
+    Paladin_MAIN: !<reference> 157b2507-71c3-4360-5278-8bb75109cee0
+    "mixamorig:Head": !<reference> c84cf8d7-89ac-473c-5c25-69e1acf7a39a
+    "mixamorig:HeadTop_End": !<reference> 252ebda3-4f21-47b8-5386-c5ecaae344af
+    "mixamorig:Hips": !<reference> db546405-5300-4daa-4607-2c954ca7dea0
+    "mixamorig:LeftArm": !<reference> b13807b1-78b0-480b-7f75-b5ef039e9e57
+    "mixamorig:LeftEye": !<reference> 6a3560df-9af4-46e3-4e26-408f1bd1e2f4
+    "mixamorig:LeftFoot": !<reference> 9c2805c4-dcc5-4ba2-7fee-a2f819758baa
+    "mixamorig:LeftForeArm": !<reference> ac61dd0f-4591-4ae2-7d9e-6a9141b39af9
+    "mixamorig:LeftHand": !<reference> d4897b54-8fdc-4406-6d1b-441d8861ada3
+    "mixamorig:LeftHandIndex1": !<reference> c9544892-4595-479a-685d-e7d84d10faea
+    "mixamorig:LeftHandIndex2": !<reference> 710ce361-9d9f-4fd5-6a1d-776c396ae317
+    "mixamorig:LeftHandIndex3": !<reference> 1e3e7891-14ee-4c9b-66ee-fe17a202b89b
+    "mixamorig:LeftHandIndex4": !<reference> 379de26a-ac9c-42e5-7932-29ccc7506797
+    "mixamorig:LeftHandMiddle1": !<reference> f8f5630a-0d89-48c5-4b71-50c965a98cb0
+    "mixamorig:LeftHandMiddle2": !<reference> 341e54eb-223a-4408-6233-8df7c465a519
+    "mixamorig:LeftHandMiddle3": !<reference> 97a7fd96-0e54-4040-49ca-46f0b0afd34e
+    "mixamorig:LeftHandMiddle4": !<reference> 1cb41b12-9731-4826-649c-e7d4f025a7a8
+    "mixamorig:LeftHandPinky1": !<reference> 58387806-4eea-4504-61b5-0369c64a89d5
+    "mixamorig:LeftHandPinky2": !<reference> c7388f70-1d41-4bfd-5bfc-bc6e4493d59c
+    "mixamorig:LeftHandPinky3": !<reference> df474689-cb9b-4fca-5417-1e946425d540
+    "mixamorig:LeftHandPinky4": !<reference> ce25d403-074b-4d3a-68ea-e1c338968dda
+    "mixamorig:LeftHandRing1": !<reference> 2b7b3012-07e6-42a5-4173-4bf726c6676a
+    "mixamorig:LeftHandRing2": !<reference> 05f294bb-c070-4ce5-6cc1-0f9500a30c3c
+    "mixamorig:LeftHandRing3": !<reference> 732ad34e-e0a1-414c-6c68-cc10ddda9f08
+    "mixamorig:LeftHandRing4": !<reference> accb1121-f9fb-46b5-5d3c-0b7d48c3cff4
+    "mixamorig:LeftHandThumb1": !<reference> fffe2212-e825-4c04-5299-ad3670431329
+    "mixamorig:LeftHandThumb2": !<reference> e6cbfd99-1463-41fb-6509-a9f80c57dcbf
+    "mixamorig:LeftHandThumb3": !<reference> c5ff2318-9aa2-42dd-6587-05acc5b74017
+    "mixamorig:LeftHandThumb4": !<reference> fabd6ba5-ca89-41cf-6061-9400d2c21911
+    "mixamorig:LeftLeg": !<reference> 04711cf7-9e7c-4a8e-4f61-38984fe3de09
+    "mixamorig:LeftShoulder": !<reference> 29576d2c-cf18-4041-40f0-df7b6c5283af
+    "mixamorig:LeftToeBase": !<reference> c7ace350-a9b2-4684-540d-4d51b33fb938
+    "mixamorig:LeftToe_End": !<reference> 013240f9-e3e3-464c-6d0f-f1dd5ba04f1a
+    "mixamorig:LeftUpLeg": !<reference> 307f9513-5e9d-48bf-6e8a-3293cd70c6e4
+    "mixamorig:Neck": !<reference> f7a0350d-ed7e-4757-6975-5d6a05b5d415
+    "mixamorig:RightArm": !<reference> e3fe2600-65d9-4624-5581-43e4a2c8b455
+    "mixamorig:RightEye": !<reference> 0d0ec21b-944e-43a5-5eb7-45e2af63393b
+    "mixamorig:RightFoot": !<reference> c20c5589-2893-42c6-4e0b-671917dad54e
+    "mixamorig:RightForeArm": !<reference> 72daf11c-485f-4fed-5def-19247e58ce03
+    "mixamorig:RightHand": !<reference> 2be6ea7d-5e63-4cd8-65b7-d63d25738626
+    "mixamorig:RightHandIndex1": !<reference> a0f5ab6c-890f-4587-6b49-e737046f8560
+    "mixamorig:RightHandIndex2": !<reference> 8da38770-0d19-4042-445f-544b3fce5528
+    "mixamorig:RightHandIndex3": !<reference> fcb6cadc-8adb-4a3e-582e-10adfeb43c45
+    "mixamorig:RightHandIndex4": !<reference> ba1e810c-8430-433a-52d7-06a605da9d5e
+    "mixamorig:RightHandMiddle1": !<reference> 7c3b02c7-b3d4-4d90-754f-c8e2a4117c93
+    "mixamorig:RightHandMiddle2": !<reference> 33c1bcce-829d-403d-43f4-e387492c0683
+    "mixamorig:RightHandMiddle3": !<reference> cb444dfb-2bd9-441d-6569-d9f680f000b6
+    "mixamorig:RightHandMiddle4": !<reference> e8a81912-8616-4160-5042-ac3ecd10ad60
+    "mixamorig:RightHandPinky1": !<reference> 04142833-2fcc-498b-5560-414e35d16837
+    "mixamorig:RightHandPinky2": !<reference> 3fa2e6be-418f-4976-5107-77b492be632a
+    "mixamorig:RightHandPinky3": !<reference> 4315844e-60c5-4959-4ac2-4a1e55210d67
+    "mixamorig:RightHandPinky4": !<reference> b5ea991f-1c65-46cc-5bd5-4b277cb76718
+    "mixamorig:RightHandRing1": !<reference> 77f72fd2-c923-4a42-7a49-9f9e582348e1
+    "mixamorig:RightHandRing2": !<reference> 1a5ec540-6c3c-4654-5b63-c9178d80c535
+    "mixamorig:RightHandRing3": !<reference> 6a1867b2-8031-4081-7634-b0a39a60168e
+    "mixamorig:RightHandRing4": !<reference> 4b3d8156-cf4d-434d-5859-4bc24ceb4ec3
+    "mixamorig:RightHandThumb1": !<reference> 419fe313-c0e4-4cb7-5068-4a6088308ac8
+    "mixamorig:RightHandThumb2": !<reference> b4e239e5-78e1-4bdb-4834-41f8f02bc9e0
+    "mixamorig:RightHandThumb3": !<reference> 859c4600-367a-459d-5f54-269d488a2a7f
+    "mixamorig:RightHandThumb4": !<reference> cc1a6573-e99d-4fb3-7a78-34c9b4bd4660
+    "mixamorig:RightLeg": !<reference> 70b48ea7-3991-4c32-6582-36f67c6ecc77
+    "mixamorig:RightShoulder": !<reference> 6af9d860-0a53-4e5f-4a19-8677f31981e3
+    "mixamorig:RightToeBase": !<reference> f1847a28-f035-4caf-4653-d14fe63760db
+    "mixamorig:RightToe_End": !<reference> db0c85a0-8f1f-4739-7c20-407f1ef46023
+    "mixamorig:RightUpLeg": !<reference> a5b9e222-dd8e-47c8-728e-a0bed0ad522b
+    "mixamorig:Shield_joint": !<reference> 9ea32977-f8e2-4a93-75b5-44b2db8271c1
+    "mixamorig:Spine": !<reference> 1eec75a1-6de7-4b95-6afb-a00980081f40
+    "mixamorig:Spine1": !<reference> 421f1d7a-5b2a-431a-78e5-627b69bc4ffd
+    "mixamorig:Spine2": !<reference> 9e0adeed-745a-4d4a-796d-ffd3e5e559c0
+    "mixamorig:Sword_joint": !<reference> d6042bfc-777f-497a-565e-af4eefc3be6f
+- !<SceneObject/e3fe2600-65d9-4624-5581-43e4a2c8b455>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightArm"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 12.607882, z: 0.000000}
+    Rotation: {x: -7.519192, y: 0.015874, z: 0.120245}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 72daf11c-485f-4fed-5def-19247e58ce03
+  Components:
+    []
+- !<SceneObject/e6cbfd99-1463-41fb-6509-a9f80c57dcbf>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandThumb2"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.808397, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -0.000040}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c5ff2318-9aa2-42dd-6587-05acc5b74017
+  Components:
+    []
+- !<SceneObject/e8a81912-8616-4160-5042-ac3ecd10ad60>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandMiddle4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.824987, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/f1847a28-f035-4caf-4653-d14fe63760db>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightToeBase"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 16.700001, z: -0.000000}
+    Rotation: {x: 41.739483, y: -1.586095, z: -1.267126}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> db0c85a0-8f1f-4739-7c20-407f1ef46023
+  Components:
+    []
+- !<SceneObject/f7a0350d-ed7e-4757-6975-5d6a05b5d415>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:Neck"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.024441, y: 15.862255, z: -1.675821}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c84cf8d7-89ac-473c-5c25-69e1acf7a39a
+  Components:
+    []
+- !<SceneObject/f8f5630a-0d89-48c5-4b71-50c965a98cb0>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandMiddle1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000024, y: 9.700759, z: 0.000012}
+    Rotation: {x: 0.000027, y: -0.000000, z: -0.000043}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 341e54eb-223a-4408-6233-8df7c465a519
+  Components:
+    []
+- !<SceneObject/fa47580a-c202-4ce8-7b53-bd2cb4597ff8>
+  PrefabRemaps:
+    []
+  Name: Paladin_J_Nordstrom_Sword
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 270762ec-47af-4e1d-4ae0-8db5bdbd9aa9
+- !<SceneObject/fabd6ba5-ca89-41cf-6061-9400d2c21911>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandThumb4"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.444960, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fcb6cadc-8adb-4a3e-582e-10adfeb43c45>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:RightHandIndex3"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 2.543033, z: 0.000000}
+    Rotation: {x: -0.000000, y: -0.000000, z: -0.000015}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ba1e810c-8430-433a-52d7-06a605da9d5e
+  Components:
+    []
+- !<SceneObject/fffe2212-e825-4c04-5299-ad3670431329>
+  PrefabRemaps:
+    []
+  Name: "mixamorig:LeftHandThumb1"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.370376, y: 3.545614, z: 1.908233}
+    Rotation: {x: 26.564951, y: 1.331029, z: 30.672256}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e6cbfd99-1463-41fb-6509-a9f80c57dcbf
+  Components:
+    []
